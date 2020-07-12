@@ -2,10 +2,6 @@
 
 https://esphome.io/cookbook/pir.html
 
-![](https://i.imgur.com/QBUQXQu.jpg)
-
-
-
 ```yaml
 binary_sensor:
   - platform: gpio
@@ -13,6 +9,14 @@ binary_sensor:
     name: "PIR Sensor"
     device_class: motion
 ```
+
+Faster drop "ON" state to "OFF" ~ 2 seconds
+![Quicker](https://i.imgur.com/KA5xH27.png)
+
+![](https://i.imgur.com/QBUQXQu.jpg)
+
+
+
 
 
 References
