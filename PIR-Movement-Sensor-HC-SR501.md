@@ -7,7 +7,11 @@ https://esphome.io/cookbook/pir.html
 
 
 ```yaml
-
+binary_sensor:
+  - platform: gpio
+    pin: <PIN_PIR_SENSOR_IS_CONNECTED_TO>
+    name: "PIR Sensor"
+    device_class: motion
 ```
 
 
