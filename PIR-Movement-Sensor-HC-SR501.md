@@ -1,5 +1,7 @@
 # HC-SR501
 
+https://esphome.io/cookbook/pir.html
+
 ![](https://i.imgur.com/QBUQXQu.jpg)
 
 
