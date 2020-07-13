@@ -13,6 +13,9 @@ binary_sensor:
 Faster drop "ON" state to "OFF" ~ 2 seconds
 ![Quicker](https://i.imgur.com/KA5xH27.png)
 
+Lower sensitivity (claimed as lower distance)
+![](https://i.imgur.com/c0jgu0Q.png)
+
 ![](https://i.imgur.com/QBUQXQu.jpg)
 
 
