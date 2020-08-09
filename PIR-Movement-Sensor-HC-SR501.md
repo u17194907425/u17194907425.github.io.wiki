@@ -25,3 +25,10 @@ Lower sensitivity (claimed as lower distance)
 References
 * https://voltiq.ru/arduino-and-sensor-hc-sr501/
 
+
+
+
+
+***
+
+![](https://i.imgur.com/0OQh2p2.png)
