@@ -1,3 +1,7 @@
+Supply Voltage: 1.8v - 5.5v
+
+
+
 ```yaml
 # 16-channels multiplexor
 mcp23017:
