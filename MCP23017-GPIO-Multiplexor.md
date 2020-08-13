@@ -1,5 +1,7 @@
 Supply Voltage: 1.8v - 5.5v
 
+**PDF**: [link](https://raw.githubusercontent.com/u17194907425/u17194907425.github.io/master/files/MCP23017pdf.pdf)
+
 
 
 ```yaml
