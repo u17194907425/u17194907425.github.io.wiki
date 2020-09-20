@@ -1,5 +1,7 @@
 # HC-SR501
 
+VCC = 4.5-20v
+
 https://esphome.io/cookbook/pir.html
 
 ```yaml
