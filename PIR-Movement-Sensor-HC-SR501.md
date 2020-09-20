@@ -26,6 +26,7 @@ Lower sensitivity (claimed as lower distance)
 
 References
 * https://voltiq.ru/arduino-and-sensor-hc-sr501/
+* https://components101.com/hc-sr501-pir-sensor
 
 
 
