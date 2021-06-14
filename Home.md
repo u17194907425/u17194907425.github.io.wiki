@@ -7,3 +7,4 @@
 * [[IR adventures]]
 * [[MH-Z19B CO2]]
 * [[1-channel mechanical relay config]]
+* [[Interlocked switches]]
